@@ -204,7 +204,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📬 Contact
 
-- **Author**: Mohamma Amin Shirazi
+- **Author**: Mohammad Amin Shirazi
 - **Email**: mashirazi96@ut.ac.ir
 - **Institution**: Tehran University of Iran
 - **Supervisor**: Dr. Bakhtiari zadeh 
