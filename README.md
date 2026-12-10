@@ -187,7 +187,7 @@ If you use this code or methodology, please cite:
   author={Shirazi, M.A. and Bakhtiari Zadeh, Salehi},
   journal={BMC Genomics},
   volume={26},
-  pages={XX},
+  pages={21},
   year={2025},
   publisher={BioMed Central},
   doi={10.1186/s12864-025-12396-x}
