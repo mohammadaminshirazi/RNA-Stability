@@ -86,7 +86,7 @@ bovine-mastitis-rna-stability/
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/bovine-mastitis-rna-stability.git
+git clone https://github.com/mohammadaminshirazi/bovine-mastitis-rna-stability.git
 cd bovine-mastitis-rna-stability
 
 # Create conda environment
