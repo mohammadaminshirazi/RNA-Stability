@@ -212,5 +212,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <p align="center">
-  <i>This work was conducted as part of an M.Sc. thesis in Animal Genetics at Iran University of Medical Sciences</i>
+  <i>This work was conducted as part of an M.Sc. thesis in Animal Genetics at Tehran University of Iran</i>
 </p>
